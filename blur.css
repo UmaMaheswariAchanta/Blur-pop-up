@@ -95,6 +95,6 @@ label{
 
 .popup.active {
      visibility: visible;
-     opacity: 0;
+     opacity: 1;
      top: 10%;
     }
